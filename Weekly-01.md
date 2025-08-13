@@ -61,7 +61,7 @@
 
 ---
 
-### Sara Hurtado
+### 👤 Sara Hurtado
 **Rol:** [Rol en el equipo]
 
 #### ✅ Avances logrados
