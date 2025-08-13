@@ -1,27 +1,25 @@
 # Weekly Report
 
-**Proyecto:** [Nombre del Proyecto]  
-**Scrum Master / Líder:** [Nombre]
+**Proyecto:** TalentTrace  
+**Scrum Master / Líder:** Emmanuel Cortés
 
 ---
 
 ## 👥 Reporte por Persona
 
 ### 👤 Emmanuel Cortés 
-**Rol:** [Rol en el equipo]
+**Rol:** Scrum Master
 
 #### ✅ Avances logrados
-- [Logro o avance 1]
-- [Logro o avance 2]
+- Creacion de User Story Mapping
+- Creacion de wiki del proyecto en el github
 - [Logro o avance 3]
 
 #### 🔍 Bloqueos / Retos
-- [Reto o problema 1]
-- [Reto o problema 2]
+- Lograr entender completamente el problema
 
 #### 📅 Prioridades para la próxima semana
-- [Prioridad 1]
-- [Prioridad 2]
+- Estructurar las interfaces mockups de la plataforma
 
 ---
 
