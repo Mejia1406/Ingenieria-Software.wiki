@@ -156,7 +156,7 @@ gantt
 | 📧 **Email** | [[dev-team@ugc-platform.com](mailto:dev-team@ugc-platform.com)](mailto:dev-team@ugc-platform.com) |
 | 💬 **Discord** | [[Únete a nuestro Discord](https://discord.gg/ugc-platform)](https://discord.gg/ugc-platform) |
 | 🐛 **Issues** | [[GitHub Issues](https://github.com/tu-repo/ugc-platform/issues)](https://github.com/tu-repo/ugc-platform/issues) |
-| 📖 **Documentación** | [[Docs Site](https://eafit-my.sharepoint.com/:w:/g/personal/efcortesr_eafit_edu_co/ETPnPeiCCLZNqxJq_zskgEEBCjoHybSadJgKRZOwpdFd1Q?e=CL41j6)] |
+| 📖 **Documentación** | [Docs Site(https://eafit-my.sharepoint.com/:w:/g/personal/efcortesr_eafit_edu_co/ETPnPeiCCLZNqxJq_zskgEEBRZPcBazQaSvy4mpGGSGtaw?e=iIaU4t)] |
 
 </div>
 
