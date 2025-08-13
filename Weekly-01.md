@@ -1,87 +1,84 @@
-Weekly Report
-Proyecto: [Nombre del Proyecto]
-Scrum Master / Líder: [Nombre]
+# Weekly Report
 
-👥 Reporte por Persona
-👤 [Nombre de la Persona]
-Rol: [Rol en el equipo]
-
-✅ Avances logrados
-[Lista de logros y avances relevantes alcanzados en la semana]
-
-[Otro avance importante]
-
-🔍 Bloqueos / Retos
-[Descripción breve de problemas, dificultades o riesgos enfrentados]
-
-[Otro reto detectado]
-
-📅 Prioridades para la próxima semana
-[Tarea o actividad prioritaria]
-
-[Otra tarea prioritaria]
+**Proyecto:** [Nombre del Proyecto]  
+**Scrum Master / Líder:** [Nombre]
 
 ---
 
-👤 [Nombre de la Persona]
-Rol: [Rol en el equipo]
+## 👥 Reporte por Persona
 
-✅ Avances logrados
-[Logro 1]
+### 👤 [Nombre de la Persona 1]  
+**Rol:** [Rol en el equipo]
 
-[Logro 2]
+#### ✅ Avances logrados
+- [Logro o avance 1]
+- [Logro o avance 2]
+- [Logro o avance 3]
 
-🔍 Bloqueos / Retos
-[Reto o problema]
+#### 🔍 Bloqueos / Retos
+- [Reto o problema 1]
+- [Reto o problema 2]
 
-[Otro reto]
-
-📅 Prioridades para la próxima semana
-[Prioridad 1]
-
-[Prioridad 2]
-
----
-
-👤 [Nombre de la Persona]
-Rol: [Rol en el equipo]
-
-✅ Avances logrados
-[Logro 1]
-
-[Logro 2]
-
-🔍 Bloqueos / Retos
-[Reto o problema]
-
-[Otro reto]
-
-📅 Prioridades para la próxima semana
-[Prioridad 1]
-
-[Prioridad 2]
+#### 📅 Prioridades para la próxima semana
+- [Prioridad 1]
+- [Prioridad 2]
 
 ---
 
-👤 [Nombre de la Persona]
-Rol: [Rol en el equipo]
+### 👤 [Nombre de la Persona 2]  
+**Rol:** [Rol en el equipo]
 
-✅ Avances logrados
-[Logro 1]
+#### ✅ Avances logrados
+- [Logro o avance 1]
+- [Logro o avance 2]
+- [Logro o avance 3]
 
-[Logro 2]
+#### 🔍 Bloqueos / Retos
+- [Reto o problema 1]
+- [Reto o problema 2]
 
-🔍 Bloqueos / Retos
-[Reto o problema]
+#### 📅 Prioridades para la próxima semana
+- [Prioridad 1]
+- [Prioridad 2]
 
-[Otro reto]
+---
 
-📅 Prioridades para la próxima semana
-[Prioridad 1]
+### 👤 [Nombre de la Persona 3]  
+**Rol:** [Rol en el equipo]
 
-[Prioridad 2]
+#### ✅ Avances logrados
+- [Logro o avance 1]
+- [Logro o avance 2]
+- [Logro o avance 3]
 
-🔎 Observaciones Generales del Equipo
-[Comentario sobre el rendimiento general del equipo]
+#### 🔍 Bloqueos / Retos
+- [Reto o problema 1]
+- [Reto o problema 2]
 
-[Aspectos de comunicación, coordinación o mejoras detectadas]
+#### 📅 Prioridades para la próxima semana
+- [Prioridad 1]
+- [Prioridad 2]
+
+---
+
+### 👤 [Nombre de la Persona 4]  
+**Rol:** [Rol en el equipo]
+
+#### ✅ Avances logrados
+- [Logro o avance 1]
+- [Logro o avance 2]
+- [Logro o avance 3]
+
+#### 🔍 Bloqueos / Retos
+- [Reto o problema 1]
+- [Reto o problema 2]
+
+#### 📅 Prioridades para la próxima semana
+- [Prioridad 1]
+- [Prioridad 2]
+
+---
+
+## 🔎 Observaciones Generales del Equipo
+- [Comentario general 1]
+- [Comentario general 2]
