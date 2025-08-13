@@ -8,47 +8,6 @@
 <a href="https://claude.ai/chat/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License"></a>
 <a href="https://claude.ai/chat/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributors-Welcome-brightgreen" alt="Contributors"></a></p>
 &lt;/div&gt;
-<hr>
-<h2>🎯 <strong>Visión del Proyecto</strong></h2>
-<p>Crear una plataforma transparente donde <strong>candidatos</strong>, <strong>empleados</strong> y <strong>empresas</strong> puedan compartir y acceder a experiencias reales sobre procesos de selección, mejorando la transparencia del mercado laboral y ayudando a candidatos a prepararse mejor para sus entrevistas.</p>
-<h2>✨ <strong>Características Principales</strong></h2>
-
-🔍 Para Candidatos | 👥 Para Empleados | 🏢 Para Empresas
--- | -- | --
-• Buscar experiencias por empresa | • Compartir proceso vivido | • Monitorear reputación
-• Leer reviews detalladas | • Verificación de identidad | • Analytics de percepción
-• Hacer preguntas específicas | • Ayudar a otros candidatos | • Responder feedback
-• Prepararse para entrevistas | • Construir reputación profesional | • Mejorar procesos
-
-
-&lt;/div&gt;
-<hr>
-<h2>📄 <strong>Licencia</strong></h2>
-<p>Este proyecto está bajo la Licencia MIT. Ver el archivo <a href="https://claude.ai/chat/LICENSE">LICENSE</a> para más detalles.</p>
-<hr>
-&lt;div align="center"&gt;
-<p><strong>Hecho con ❤️ por el equipo de UGC Platform</strong></p>
-<p>⭐ <strong>¡No olvides dar una estrella al repo si te gusta el proyecto!</strong> ⭐</p>
-&lt;/div&gt;
-<blockquote>
-<p><strong>💡 Tip:</strong> Usa la barra de búsqueda de GitHub para encontrar rápidamente cualquier página de esta wiki.</p>
-</blockquote>
-<p><strong>Última actualización:</strong> <em>Enero 2025</em> | <strong>Versión Wiki:</strong> <em>1.0.0</em></p></body></html><!--EndFragment-->
-</body>
-</html># 🏢 User Generated Content - Selection Process Platform
-
-
-
-**Una plataforma web para recolectar y compartir experiencias de procesos de selección**
-
-[![Status](https://img.shields.io/badge/Status-In%20Development-orange)](https://github.com/tu-repo/ugc-platform)
-[![Version](https://img.shields.io/badge/Version-1.0.0--alpha-blue)](https://github.com/tu-repo/ugc-platform/releases)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Contributors](https://img.shields.io/badge/Contributors-Welcome-brightgreen)](CONTRIBUTING.md)
-
-</div>
-
----
 
 ## 🎯 **Visión del Proyecto**
 
