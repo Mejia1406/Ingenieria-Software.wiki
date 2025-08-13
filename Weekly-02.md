@@ -25,17 +25,15 @@
 **Rol:** Desarrollador
 
 #### ✅ Avances logrados
-- [Logro o avance 1]
-- [Logro o avance 2]
-- [Logro o avance 3]
+- Creación de mockups de interfaces del programa.
 
 #### 🔍 Bloqueos / Retos
-- [Reto o problema 1]
+- Tener seguridad de que la interfaz cumpla con cada requisito del sistema.
 - [Reto o problema 2]
 
 #### 📅 Prioridades para la próxima semana
-- [Prioridad 1]
-- [Prioridad 2]
+- Creación de ambiente virtual 
+- Ejecución de pruebas de aceptación
 
 ---
 
@@ -61,7 +59,7 @@
 **Rol:** Desarrollador
 
 #### ✅ Avances logrados
-- Esta semana trabaje en el desarrollo del diagrama de publico objetivo y el diagrama de descripción de procesos de interacción, con los cuales principalmente definimos las proto-personas a las cuales aplica la problemática 
+- Esta semana trabaje en el desarrollo del diagrama de publico objetivo y el diagrama de descripción de procesos de interacción, con los cuales principalmente definimos las proto-personas a las cuales aplica la problemática.
 
 #### 🔍 Bloqueos / Retos
 - No tuve ningún problema a la hora de definir estos diagramas
