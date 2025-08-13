@@ -61,7 +61,7 @@
 **Rol:** Desarrollador
 
 #### ✅ Avances logrados
-- Esta semana trabaje en el desarrollo de el diagrama de publico objetivo y el diagrama de descripción de procesos de interacción. Con los cuales principalmente definimos las proto-personas a las cuales aplica la problemática 
+- Esta semana trabaje en el desarrollo del diagrama de publico objetivo y el diagrama de descripción de procesos de interacción, con los cuales principalmente definimos las proto-personas a las cuales aplica la problemática 
 
 #### 🔍 Bloqueos / Retos
 - No tuve ningún problema a la hora de definir estos diagramas
