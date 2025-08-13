@@ -29,7 +29,6 @@
 
 #### 🔍 Bloqueos / Retos
 - Tener seguridad de que la interfaz cumpla con cada requisito del sistema.
-- [Reto o problema 2]
 
 #### 📅 Prioridades para la próxima semana
 - Creación de ambiente virtual 
