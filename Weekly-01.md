@@ -7,7 +7,7 @@
 
 ## 👥 Reporte por Persona
 
-### 👤 [Nombre de la Persona 1]  
+### 👤 Emmanuel Cortés 
 **Rol:** [Rol en el equipo]
 
 #### ✅ Avances logrados
@@ -25,7 +25,7 @@
 
 ---
 
-### 👤 [Nombre de la Persona 2]  
+### 👤 Samuel Moncada 
 **Rol:** [Rol en el equipo]
 
 #### ✅ Avances logrados
@@ -43,7 +43,7 @@
 
 ---
 
-### 👤 [Nombre de la Persona 3]  
+### 👤 Hellen Yanes 
 **Rol:** [Rol en el equipo]
 
 #### ✅ Avances logrados
@@ -61,7 +61,7 @@
 
 ---
 
-### 👤 [Nombre de la Persona 4]  
+### Sara Hurtado
 **Rol:** [Rol en el equipo]
 
 #### ✅ Avances logrados
