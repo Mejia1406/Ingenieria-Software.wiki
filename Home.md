@@ -126,23 +126,6 @@ gantt
 
 ---
 
-## 🤝 **Contribuciones**
-
-¡Contribuciones son bienvenidas! Por favor lee nuestras [[guías de contribución](https://claude.ai/chat/CONTRIBUTING.md)](CONTRIBUTING.md) antes de empezar.
-
-### 🌟 **Contributors**
-
-<div align="center">
-
-<!-- Aquí van los avatares de contributors cuando los tengas -->
-<a href="https://github.com/tu-usuario">
-  <img src="https://via.placeholder.com/60x60/4A90E2/FFFFFF?text=TU" width="60" height="60" style="border-radius: 50%;">
-</a>
-
-**¿Quieres aparecer aquí? ¡Haz tu primera contribución!**
-
-</div>
-
 ---
 
 ## 📞 **Contacto y Soporte**
