@@ -7,8 +7,8 @@
 
 ## 👥 Reporte por Persona
 
-### 👤 [Nombre de la Persona 1]  
-**Rol:** [Rol en el equipo]
+### 👤 Emmanuel Cortés  
+**Rol:** Scrum Master
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
@@ -25,8 +25,8 @@
 
 ---
 
-### 👤 [Nombre de la Persona 2]  
-**Rol:** [Rol en el equipo]
+### 👤Samuel Moncada 
+**Rol:** Desarrollador
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
@@ -43,8 +43,8 @@
 
 ---
 
-### 👤 [Nombre de la Persona 3]  
-**Rol:** [Rol en el equipo]
+### 👤 Hellen Yanes
+**Rol:** Desarrollador
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
@@ -61,24 +61,17 @@
 
 ---
 
-### 👤 [Nombre de la Persona 4]  
-**Rol:** [Rol en el equipo]
+### 👤 Sara Hurtado 
+**Rol:** Desarrollador
 
 #### ✅ Avances logrados
-- [Logro o avance 1]
-- [Logro o avance 2]
-- [Logro o avance 3]
+- Esta semana trabaje en el desarrollo de el diagrama de publico objetivo y el diagrama de descripción de procesos de interacción. Con los cuales principalmente definimos las proto-personas a las cuales aplica la problemática 
 
 #### 🔍 Bloqueos / Retos
-- [Reto o problema 1]
-- [Reto o problema 2]
+- No tuve ningún problema a la hora de definir estos diagramas
 
 #### 📅 Prioridades para la próxima semana
-- [Prioridad 1]
-- [Prioridad 2]
+- Creación de ambiente, pruebas de aceptación
 
 ---
 
-## 🔎 Observaciones Generales del Equipo
-- [Comentario general 1]
-- [Comentario general 2]
