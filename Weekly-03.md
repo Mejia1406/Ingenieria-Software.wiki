@@ -7,8 +7,8 @@
 
 ## 👥 Reporte por Persona
 
-### 👤 [Nombre de la Persona 1]  
-**Rol:** [Rol en el equipo]
+### 👤 Emmanuel Cortés 
+**Rol:** Scrum Master
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
@@ -25,8 +25,8 @@
 
 ---
 
-### 👤 [Nombre de la Persona 2]  
-**Rol:** [Rol en el equipo]
+### 👤 Samuel Moncada
+**Rol:** Developer
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
@@ -43,8 +43,8 @@
 
 ---
 
-### 👤 [Nombre de la Persona 3]  
-**Rol:** [Rol en el equipo]
+### 👤 Hellen Yanes
+**Rol:** Developer
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
@@ -61,8 +61,8 @@
 
 ---
 
-### 👤 [Nombre de la Persona 4]  
-**Rol:** [Rol en el equipo]
+### 👤 Sara Hurtado 
+**Rol:** Developer
 
 #### ✅ Avances logrados
 - [Logro o avance 1]
