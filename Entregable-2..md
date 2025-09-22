@@ -7,7 +7,7 @@
 
 ## 3. Diagrama de Entidad-Relación
 
-![EDT](https://github.com/user-attachments/assets/c6655762-2014-4d42-80bd-8579f1bd101c)
+![Diagrama ER de base de datos (pata de gallo)](https://github.com/user-attachments/assets/0266361f-ad29-4d48-a5de-c4cab8358adb)
 
 
 ## 4. Diagrama de Componentes
