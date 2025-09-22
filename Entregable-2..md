@@ -17,6 +17,6 @@
 
 ## 5. Diagrama de Despliegue
 
-![Diagrama drawio (1)](https://github.com/user-attachments/assets/3ca82679-c2ed-4aba-a7e7-dd32d15385c3)
+![Diagrama drawio (1) (1)](https://github.com/user-attachments/assets/d089c374-800b-4e31-bc2f-edeed2d5d43c)
 
 
