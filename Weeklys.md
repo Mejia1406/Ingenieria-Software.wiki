@@ -268,16 +268,16 @@
 ### 👤 Emmanuel Cortés
 **Rol:** Scrum Master  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -286,16 +286,16 @@
 ### 👤 Samuel Moncada
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -304,14 +304,14 @@
 ### 👤 Hellen Yanes
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - Creación de mi branch personal.  
 - Intento de conexión con la base de datos.  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - No logré conectar la base de datos en mi equipo, ya que los archivos de configuración deben editarse y esto afectaría a mis compañeros que trabajan en Windows.  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - Investigar nuevas opciones para conectar la base de datos desde Mac.  
 - Trabajar en la entrega 2.  
 
@@ -320,16 +320,17 @@
 ### 👤 Sara Hurtado
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - Segui trabajando en la de la pagina CompanyDetail.
 - Empezamos a revisar de que iba la entrega 2
 - Realizamos la retrospectiva del Sprint 1
 
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - Casi no logro conectar la pagina de Companies con la de CompanyDetail  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
+-Mirar el entregable 2 y reunirnos
  
 
 ## Weekly 06 10‐09‐2025
@@ -338,16 +339,16 @@
 ### 👤 Emmanuel Cortés
 **Rol:** Scrum Master  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -356,16 +357,16 @@
 ### 👤 Samuel Moncada
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -374,15 +375,15 @@
 ### 👤 Hellen Yanes
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - Actualización de las weeklys pendientes.  
 - Reunión con el equipo para organizar tareas de la entrega 2.  
 - Definición de mis responsabilidades en el entregable.  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - No tuve bloqueos esta semana.  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - Creación de diagramas de clases.  
 - Creación de diagrama de comportamiento.  
 
@@ -391,14 +392,14 @@
 ### 👤 Sara Hurtado
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - Hicimos una reunión de equipo para definir que iba a hacer cada uno en el entregable 2
 - Adelante el mapa de despliegle y algunas cositas basicas del entregable
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - No tuve problemas al desarrollar estas actividades 
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - Finalizar detalles de la entrega 2 
 - Prepararse para el review del Sprint 2 
 
@@ -407,16 +408,16 @@
 ### 👤 Emmanuel Cortés
 **Rol:** Scrum Master  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -425,16 +426,16 @@
 ### 👤 Samuel Moncada
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -443,16 +444,16 @@
 ### 👤 Hellen Yanes
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -461,17 +462,17 @@
 ### 👤 Sara Hurtado
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - Cree compañias imaginarias en la base de datos para agregarlas en la pagina de Companies.  
 - Realize modificaciones en el backlog y la wiki 
 - Cree los detalles de cada compañia inventada ya que como la base de datos esta conectada a la aplicación se puede mostrar atraves de esta sin necesidad de hacer simulaciones como lo implemente en un principio.
 - Realice el diagrama de componentes. 
 - Revisar el entregable 2
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - Al estar la base de datos conectada me resulto complicado que me mostrará los resultados esperado en la pagina de companyDetail   
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 -  Estar preparados para exponer  nuestro sprint 2 en el review
 
 
@@ -482,16 +483,16 @@
 ### 👤 Emmanuel Cortés
 **Rol:** Scrum Master  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -500,16 +501,16 @@
 ### 👤 Samuel Moncada
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -518,16 +519,16 @@
 ### 👤 Hellen Yanes
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
@@ -536,16 +537,16 @@
 ### 👤 Sara Hurtado
 **Rol:** Developer  
 
-#### ✅ Avances logrados
+**✅ Avances logrados**
 - [Logro o avance 1]  
 - [Logro o avance 2]  
 - [Logro o avance 3]  
 
-#### 🔍 Bloqueos / Retos
+**🔍 Bloqueos / Retos**
 - [Reto o problema 1]  
 - [Reto o problema 2]  
 
-#### 📅 Prioridades para la próxima semana
+**📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
 - [Prioridad 2]  
 
