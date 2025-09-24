@@ -190,7 +190,7 @@
 - No tuve ningún problema dado que cloné el ambiente correctamente  
 
 **📅 Prioridades para la próxima semana**  
-- Implementar la interfaz relacionada a la página de empresas (reviews, about, ranking, etc.), específicamente la que se muestra cuando el usuario selecciona una empresa  
+- Implementar la interfaz relacionada a la página de empresas (reviews, about, ranking, etc.).  
 
 ---
 ## Weekly 04 27‐08‐2025
@@ -250,17 +250,17 @@
 **Rol:** Developer  
 
 **✅ Avances logrados**  
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Empecé a desarrollar la interfaz del programa netamente decorativo.  
+- Implemente la pagina de Companies en el codigo que es donde se muestran todas las compañias
+
 
 **🔍 Bloqueos / Retos**  
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- No tuve ninguna difucultad dado a que era una simulación sin base de datos.
+ 
 
 **📅 Prioridades para la próxima semana**  
-- Creación de interfaz de usuario página *Empresa*  
-- [Prioridad 2]  
+- Creación de interfaz de ConmpanuDetail (que me va a mostrar detalladamente ) 
+
 
 
 ## Weekly 05 03‐09‐2025
@@ -321,17 +321,16 @@
 **Rol:** Developer  
 
 #### ✅ Avances logrados
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Segui trabajando en la de la pagina CompanyDetail.
+- Empezamos a revisar de que iba la entrega 2
+- Realizamos la retrospectiva del Sprint 1
+
 
 #### 🔍 Bloqueos / Retos
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Casi no logro conectar la pagina de Companies con la de CompanyDetail  
 
 #### 📅 Prioridades para la próxima semana
-- [Prioridad 1]  
-- [Prioridad 2]  
+ 
 
 ## Weekly 06 10‐09‐2025
 
@@ -393,17 +392,15 @@
 **Rol:** Developer  
 
 #### ✅ Avances logrados
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Hicimos una reunión de equipo para definir que iba a hacer cada uno en el entregable 2
+- Adelante el mapa de despliegle y algunas cositas basicas del entregable
 
 #### 🔍 Bloqueos / Retos
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- No tuve problemas al desarrollar estas actividades 
 
 #### 📅 Prioridades para la próxima semana
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Finalizar detalles de la entrega 2 
+- Prepararse para el review del Sprint 2 
 
 ## Weekly 07 17‐09‐2025
 
@@ -465,17 +462,18 @@
 **Rol:** Developer  
 
 #### ✅ Avances logrados
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Cree compañias imaginarias en la base de datos para agregarlas en la pagina de Companies.  
+- Realize modificaciones en el backlog y la wiki 
+- Cree los detalles de cada compañia inventada ya que como la base de datos esta conectada a la aplicación se puede mostrar atraves de esta sin necesidad de hacer simulaciones como lo implemente en un principio.
+- Realice el diagrama de componentes. 
+- Revisar el entregable 2
 
 #### 🔍 Bloqueos / Retos
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Al estar la base de datos conectada me resulto complicado que me mostrará los resultados esperado en la pagina de companyDetail   
 
 #### 📅 Prioridades para la próxima semana
-- [Prioridad 1]  
-- [Prioridad 2]  
+-  Estar preparados para exponer  nuestro sprint 2 en el review
+
 
 ## Weekly 08 24‐09‐2025
 
