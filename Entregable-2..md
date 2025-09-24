@@ -5,6 +5,9 @@
 
 ## 2. Diagrama de Clases
 
+<img width="3079" height="2406" alt="Diagrama de clases IS - Clase UML" src="https://github.com/user-attachments/assets/5472562e-bb1a-4418-9f51-5c8430f037fc" />
+
+
 ## 3. Diagrama de Entidad-Relación
 
 ![Diagrama ER de base de datos (pata de gallo)](https://github.com/user-attachments/assets/0266361f-ad29-4d48-a5de-c4cab8358adb)
