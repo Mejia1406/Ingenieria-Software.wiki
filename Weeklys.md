@@ -199,17 +199,14 @@
 **Rol:** Scrum Master  
 
 **✅ Avances logrados**  
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Creacion de la funcionalidad del login  
+- Creacion de la funcionalidad de register  
 
 **🔍 Bloqueos / Retos**  
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- conectar el registro a una base de datos  
 
 **📅 Prioridades para la próxima semana**  
 - Creación de interfaz de usuario página *Reviews*  
-- [Prioridad 2]  
 
 ---
 
@@ -269,17 +266,15 @@
 **Rol:** Scrum Master  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Realizamos la retrospectiva del sprint 1  
+- Aprendizaje de conceptos de arquitectura aplicada a nuestra app 
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Pensar cual arquitectura se adapta mejor al proyecto 
+- Pensar y reflexionar respecto a lo hecho en el sprint 1  
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Empezar con la construcción de la arquitectura del proyecto  
 
 ---
 
@@ -340,17 +335,14 @@
 **Rol:** Scrum Master  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Creacion y organizacion de la arquitecura del proyecto  
+- Hicimos una reunión de equipo para definir que iba a hacer cada uno en el entregable 2  
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Implementar la mejor estrategia para nuestras necesidades teniendo en cuenta los RNF que definimos 
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Construir los diagramas de arbol y definir las tecnologias a usar considerando los consejos de los de magneto
 
 ---
 
@@ -409,17 +401,15 @@
 **Rol:** Scrum Master  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Construccion del diagrama de arbol de directorios  
+- Definicion de herramientas tecnologicas a utilizar   
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- No hubo ningun tipo de bloqueo y reto.
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Preparar todo el sprint 2  
+- Coordinar que cada uno de los miembros cumpla con lo que se comprometio a hacer para el sprint2
 
 ---
 
@@ -484,17 +474,15 @@
 **Rol:** Scrum Master  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
+- Entrega del sprint 2  
+- Sustentacion de los avances del proyecto  
 - [Logro o avance 3]  
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Prepararme para la sustentacion de los avances del proyecto  
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Entender a profundidad el Sprint 3 
 
 ---
 
