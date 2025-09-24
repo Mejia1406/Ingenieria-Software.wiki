@@ -1,8 +1,6 @@
  ## Weekly 01 06‐08‐2025
  
 
-## 👥 Reporte por Persona  
-
 ---
 
 ### 👤 Emmanuel Cortés  
