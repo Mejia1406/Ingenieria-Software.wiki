@@ -60,3 +60,65 @@
 
 **📅 Prioridades para la próxima semana**  
 - Realizar los diagramas que faltan del punto uno de la primera entrega  
+
+## Weekly 02
+
+### 👤 Emmanuel Cortés  
+**Rol:** Scrum Master
+
+#### ✅ Avances logrados
+- Creación de mockups de interfaces del programa
+
+#### 🔍 Bloqueos / Retos
+- Asegurarme que cada interfaz cumpla con los requisitos que establecimos
+
+#### 📅 Prioridades para la próxima semana
+- Creación de ambiente virtual
+- Ejecución de pruebas de aceptación
+
+---
+
+### 👤Samuel Moncada 
+**Rol:** Desarrollador
+
+#### ✅ Avances logrados
+- Creación de mockups de interfaces del programa.
+
+#### 🔍 Bloqueos / Retos
+- Tener seguridad de que la interfaz cumpla con cada requisito del sistema.
+
+#### 📅 Prioridades para la próxima semana
+- Creación de ambiente virtual 
+- Ejecución de pruebas de aceptación
+
+---
+
+### 👤 Hellen Yanes
+**Rol:** Desarrollador
+
+#### ✅ Avances logrados
+- Elaboración de las descripciones de las 3 aplicaciones seleccionadas.
+- Inclusión de capturas de pantalla en el documento de entrega.
+
+#### 🔍 Bloqueos / Retos
+- Ajustar las descripciones para diferenciarlas claramente de nuestra propuesta.
+
+#### 📅 Prioridades para la próxima semana
+- Participar en la creación del ambiente virtual.
+- Apoyar en las pruebas de aceptación.
+
+---
+
+### 👤 Sara Hurtado 
+**Rol:** Desarrollador
+
+#### ✅ Avances logrados
+- Esta semana trabaje en el desarrollo del diagrama de publico objetivo y el diagrama de descripción de procesos de interacción, con los cuales principalmente definimos las proto-personas a las cuales aplica la problemática.
+
+#### 🔍 Bloqueos / Retos
+- No tuve ningún problema a la hora de definir estos diagramas
+
+#### 📅 Prioridades para la próxima semana
+- Creación de ambiente, pruebas de aceptación
+
+---
