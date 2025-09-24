@@ -214,17 +214,15 @@
 **Rol:** Developer  
 
 **✅ Avances logrados**  
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Creación de login y register agregando funcionalidades.   
+- Conexión a la base de datos.  
 
 **🔍 Bloqueos / Retos**  
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Lograr conectar a la base de datos correctamente en cada colección.  
+
 
 **📅 Prioridades para la próxima semana**  
-- Creación de la base de datos en MongoDB  
-- [Prioridad 2]  
+- Creación interfaz "Reviews" y conexión a la base de datos.  
 
 ---
 
@@ -282,17 +280,17 @@
 **Rol:** Developer  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Creación interfaz de "Reviews"  
+- Agregar funcionalidad a la interfaz "Reviews"
+- Lograr conexión de "Reviews" a la base de datos.  
+  
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Mucha perdida de datos y variables las cuales no se enviaban correctamente desde el frontend al backend.    
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Planificación entrega 2 del proyecto.
+
 
 ---
 
@@ -350,17 +348,14 @@
 **Rol:** Developer  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Creación de perfil de cada usuario para editar campos.
+- Lograr conectar cada actualización del campo a la base de datos. 
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Perdida de datos y no actualizaciones de campos los cuales eran editados desde la interfaz del perfil.
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Construir el diagrama de entidad relación.
 
 ---
 
@@ -417,18 +412,13 @@
 **Rol:** Developer  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Construcción diagrama de entidad-relación. 
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- Tenia dudas acerca de si podia realizar este diagrama por el tipo de base de datos. 
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
-
+- Preparación entrega 2
 ---
 
 ### 👤 Hellen Yanes
@@ -490,17 +480,14 @@
 **Rol:** Developer  
 
 **✅ Avances logrados**
-- [Logro o avance 1]  
-- [Logro o avance 2]  
-- [Logro o avance 3]  
+- Sustentación entrega 2.
+- Entrega 2.
 
 **🔍 Bloqueos / Retos**
-- [Reto o problema 1]  
-- [Reto o problema 2]  
+- No hubo ningún problema.
 
 **📅 Prioridades para la próxima semana**
-- [Prioridad 1]  
-- [Prioridad 2]  
+- Comprensión entrega 3 y realización.
 
 ---
 
