@@ -5,7 +5,7 @@
 
 ## 2. Diagrama de Clases
 
-<img width="3079" height="2406" alt="Diagrama de clases IS - Clase UML" src="https://github.com/user-attachments/assets/5472562e-bb1a-4418-9f51-5c8430f037fc" />
+![Diagrama de clases IS](https://github.com/user-attachments/assets/8032f717-a2d9-4ef4-be45-4ddb60853f13)
 
 
 ## 3. Diagrama de Entidad-Relación
