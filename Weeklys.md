@@ -556,7 +556,6 @@
 - Conexión a base de datos de las reviews por empresa
 - Creación de frontend y backend de administrador
 
-Entrega 2.
 **🔍 Bloqueos / Retos**
 
 - Tuve problemas con la creación del backend de administrador y su frontend debido a problemas de comunicación entre estos dos, y campos vacios o erroneos.
