@@ -527,6 +527,7 @@
 
 
 ## Weekly 09 1‐10‐2025
+
 ### 👤 Emmanuel Cortés
 **Rol:** Scrum Master
 
@@ -552,15 +553,16 @@
 **✅ Avances logrados**
 
 - Modificacíon ubicación botón "Escribir Experiencia"
+- Conexión a base de datos de las reviews por empresa
+- Creación de frontend y backend de administrador
 
 Entrega 2.
 **🔍 Bloqueos / Retos**
 
-No hubo ningún problema.
+- Tuve problemas con la creación del backend de administrador y su frontend debido a problemas de comunicación entre estos dos, y campos vacios o erroneos.
 
 **📅 Prioridades para la próxima semana**
-- Conexión a base de datos de las reviews por empresa
-- Creación de frontend y backend de administrador
+- Creación perfil de reclutador
 
 ---
 
@@ -599,4 +601,3 @@ No hubo ningún problema.
 
 [Prioridad 1]
 [Prioridad 2]
-
