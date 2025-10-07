@@ -523,5 +523,73 @@
 
 **📅 Prioridades para la próxima semana**
 - [Prioridad 1]  
-- [Prioridad 2]  
+- [Prioridad 2]
+
+
+Weekly 09 1‐10‐2025
+👤 Emmanuel Cortés
+Rol: Scrum Master
+
+✅ Avances logrados
+
+[Logro o avance 1]
+[Logro o avance 2]
+[Logro o avance 3]
+🔍 Bloqueos / Retos
+
+[Reto o problema 1]
+[Reto o problema 2]
+📅 Prioridades para la próxima semana
+
+[Prioridad 1]
+[Prioridad 2]
+
+👤 Samuel Moncada
+Rol: Developer
+
+✅ Avances logrados
+
+- Modificacíon ubicación botón "Escribir Experiencia"
+
+Entrega 2.
+🔍 Bloqueos / Retos
+
+No hubo ningún problema.
+
+📅 Prioridades para la próxima semana
+- Conexión a base de datos de las reviews por empresa
+- Creación de frontend y backend de administrador
+
+👤 Hellen Yanes
+Rol: Developer
+
+✅ Avances logrados
+
+[Logro o avance 1]
+[Logro o avance 2]
+[Logro o avance 3]
+🔍 Bloqueos / Retos
+
+[Reto o problema 1]
+[Reto o problema 2]
+📅 Prioridades para la próxima semana
+
+[Prioridad 1]
+[Prioridad 2]
+👤 Sara Hurtado
+Rol: Developer
+
+✅ Avances logrados
+
+[Logro o avance 1]
+[Logro o avance 2]
+[Logro o avance 3]
+🔍 Bloqueos / Retos
+
+[Reto o problema 1]
+[Reto o problema 2]
+📅 Prioridades para la próxima semana
+
+[Prioridad 1]
+[Prioridad 2]
 
